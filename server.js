@@ -322,24 +322,6 @@ app.delete("/api/berita/:id", checkAuth, async (req, res) => {
   }
 });
 
-/* * ========================================
- * API ENDPOINTS UNTUK ADMIN
- * ========================================
- */
-
-// app.get("/api/admin/register-super-admin", async (req, res) => {
-//   try {
-//     const hashedPassword = await bcrypt.hash("admin-kkg-2025*", 10);
-//     await db.Admin.create({
-//       username: "admin",
-//       password: hashedPassword,
-//     });
-//     res.send("Admin pertama berhasil dibuat!");
-//   } catch (error) {
-//     res.status(500).send(error.message);
-//   }
-// });
-
 app.post("/api/admin/login", async (req, res) => {
   try {
     const { username, password } = req.body;
